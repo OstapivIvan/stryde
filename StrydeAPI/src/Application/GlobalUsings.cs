@@ -1,0 +1,11 @@
+global using Ardalis.GuardClauses;
+global using AutoMapper;
+global using AutoMapper.QueryableExtensions;
+global using Microsoft.EntityFrameworkCore;
+global using FluentValidation;
+global using MediatR;
+global using Stryde.Application.Common.Interfaces;
+global using Stryde.Application.Common.Mappings;
+global using Stryde.Application.Common.Models;
+global using Stryde.Domain.Entities;
+global using Stryde.Domain.Enums;

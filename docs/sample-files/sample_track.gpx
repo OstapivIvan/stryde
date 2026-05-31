@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="FileExamples.com" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Sample GPS Track</name><time>2024-01-15T10:00:00Z</time></metadata>
+  <wpt lat="40.7128" lon="-74.0060"><ele>10</ele><name>Start</name></wpt>
+  <wpt lat="40.7580" lon="-73.9855"><ele>15</ele><name>Midpoint</name></wpt>
+  <wpt lat="40.7829" lon="-73.9654"><ele>20</ele><name>End</name></wpt>
+  <trk><name>Morning Run</name><trkseg>
+    <trkpt lat="40.7128" lon="-74.0060"><ele>10</ele><time>2024-01-15T10:00:00Z</time></trkpt>
+    <trkpt lat="40.7300" lon="-73.9950"><ele>14</ele><time>2024-01-15T10:10:00Z</time></trkpt>
+    <trkpt lat="40.7580" lon="-73.9855"><ele>15</ele><time>2024-01-15T10:25:00Z</time></trkpt>
+    <trkpt lat="40.7829" lon="-73.9654"><ele>20</ele><time>2024-01-15T10:40:00Z</time></trkpt>
+  </trkseg></trk>
+</gpx>

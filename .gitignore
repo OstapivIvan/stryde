@@ -1,0 +1,38 @@
+# Python / ML
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+ml-service/.env
+ml-service/data/
+
+# Data
+data/
+
+# .NET
+StrydeAPI/**/bin/
+StrydeAPI/**/obj/
+StrydeAPI/**/*.user
+StrydeAPI/**/*.suo
+StrydeAPI/**/.vs/
+StrydeAPI/**/appsettings.Development.json
+
+# Node / Expo
+StrydeMobile/node_modules/
+StrydeMobile/.expo/
+StrydeMobile/dist/
+StrydeMobile/.env
+StrydeMobile/android/
+StrydeMobile/ios/
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/

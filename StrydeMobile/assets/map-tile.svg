@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <defs>
+    <linearGradient id="route-glow" x1="0" y1="0" x2="400" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#48D4FF"></stop>
+      <stop offset="1" stop-color="#2B9EC8"></stop>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3"></feGaussianBlur></filter>
+    <pattern id="streets" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#0E2433"></rect>
+      <path d="M0 12 H40 M0 28 H40 M14 0 V40 M30 0 V40" stroke="#16344A" stroke-width="0.6"></path>
+    </pattern>
+  </defs>
+  <rect width="400" height="240" fill="url(#streets)"></rect>
+  <path d="-20 200 C 60 180, 140 220, 240 200 S 380 230, 420 210 V260 H-20 Z" fill="#0A2030"></path>
+  <path d="M260 30 Q 320 40 340 80 Q 360 130 320 150 Q 270 170 250 130 Q 240 80 260 30 Z" fill="#0F2A2E" opacity="0.9"></path>
+  <path d="M30 200 C 90 180, 110 90, 180 90 S 280 60, 320 130 S 380 180, 380 60" stroke="url(#route-glow)" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.45" filter="url(#glow)"></path>
+  <path d="M30 200 C 90 180, 110 90, 180 90 S 280 60, 320 130 S 380 180, 380 60" stroke="url(#route-glow)" stroke-width="2.5" stroke-linecap="round" fill="none"></path>
+  <circle cx="30" cy="200" r="5" fill="#48D4FF"></circle>
+  <circle cx="30" cy="200" r="9" fill="none" stroke="#48D4FF" stroke-width="1.5" opacity="0.5"></circle>
+  <circle cx="380" cy="60" r="5" fill="#fff"></circle>
+</svg>
